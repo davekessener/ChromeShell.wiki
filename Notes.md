@@ -21,3 +21,5 @@ Core:
 calling an imported function uses the current local
 memory + stack with the remote global memory + ports
 
+function calling by index (imported + local); reserve/release
+happens automatically
