@@ -1,7 +1,7 @@
 Core:
 - code [ROM]
   - multiple segregated modules/functions
-- imports
+- imports (dynamic + static)
 - exports
 - stack
 - local memory
@@ -18,7 +18,7 @@ Core:
 - ports (I/O)
 - interrupt queue
 
-calling an imported function uses the current local
+calling a dynamic imported function uses the current local
 memory + stack with the remote global memory + ports
 
 function calling by index (imported + local); reserve/release
